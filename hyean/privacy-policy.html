@@ -1,1 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 | 혜안 사주 · 타로 (HyeAn Saju &amp; Tarot)</title>
+  <style>
+    :root {
+      --bg: #0c0e18;
+      --card: #141726;
+      --border: rgba(212, 175, 55, 0.28);
+      --gold: #e5c158;
+      --text: #edece6;
+      --muted: #a6a49d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #181c30 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      color: var(--gold);
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 17px;
+      color: var(--gold);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 15px;
+      color: #f6f1e3;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    a { color: var(--gold); }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      border: 1px solid var(--border);
+      background: rgba(212, 175, 55, 0.1);
+      margin-bottom: 12px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% On-Device Privacy</span>
+    <h1>개인정보처리방침 (Privacy Policy)</h1>
+    <p class="meta">
+      앱 이름: 혜안 사주 · 타로 (HyeAn Saju &amp; Tarot) &nbsp;|&nbsp;
+      최종 업데이트: 2026-12-23 &nbsp;|&nbsp;
+      문의: <a href="mailto:doorumi.shop@gmail.com">doorumi.shop@gmail.com</a>
+    </p>
 
+    <h2>한국어</h2>
+    <p>
+      <strong>혜안 사주 · 타로</strong>(이하 "앱")는 이용자의 개인정보를 소중히 여기며,
+      모든 사주·타로·관상·손금·성명학 분석을 <strong>100% 기기 내(온디바이스)</strong>에서 수행합니다.
+      외부 AI API 서버로 이용자의 얼굴 사진, 손금 사진, 생년월일시, 분석 결과를 전송하지 않습니다.
+    </p>
+
+    <h3>1. 처리하는 정보 및 저장 위치</h3>
+    <ul>
+      <li><strong>프로필 정보(이름, 성별, 생년월일시, 양/음력·윤달 여부):</strong> 기기 내부 Room 데이터베이스에만 저장됩니다.</li>
+      <li><strong>관상·손금 촬영 이미지:</strong> 기기 내부에서만 분석되며, 저장을 선택한 경우 앱 전용 저장소(<code>history_images/</code>)에만 보관됩니다.</li>
+      <li><strong>앱 설정(언어, 다크모드, 알림 여부 등):</strong> 기기 내부 DataStore에 저장됩니다.</li>
+      <li><strong>클라우드 백업 제외:</strong> 생년월일시·사진이 담긴 DB와 이미지는 Android 클라우드 백업에서 제외되며, 새 기기로 직접 이전할 때에만 전송됩니다.</li>
+    </ul>
+
+    <h3>2. 제3자 SDK 및 광고</h3>
+    <p>앱은 무료 서비스 운영 및 알림 제공을 위해 아래 Google 서비스를 사용합니다.</p>
+    <ul>
+      <li><strong>Google AdMob:</strong> 광고 표시 및 성과 측정 (광고 식별자 등 기기 정보는 Google 개인정보처리방침에 따라 처리됩니다.)</li>
+      <li><strong>Firebase Cloud Messaging (FCM):</strong> 알림을 켠 경우 푸시 알림 발송을 위한 토큰 관리</li>
+    </ul>
+
+    <h3>3. 앱 권한 안내</h3>
+    <ul>
+      <li><strong>카메라 (<code>CAMERA</code>):</strong> 관상·손금 촬영 분석 시에만 사용됩니다.</li>
+      <li><strong>알림 (<code>POST_NOTIFICATIONS</code>):</strong> 매일 오전 8시 일진 브리핑 알림 발송 시에만 사용됩니다.</li>
+    </ul>
+
+    <h3>4. 데이터 삭제 방법</h3>
+    <p>
+      앱 내 <strong>설정 → 모든 내 데이터 삭제</strong>를 실행하거나 앱을 삭제하면 기기에 저장된 모든 프로필·기록·이미지가 즉시 영구 삭제됩니다.
+    </p>
+
+    <hr />
+
+    <h2>English</h2>
+    <p>
+      <strong>HyeAn Saju &amp; Tarot</strong> ("the App") respects your privacy.
+      All Saju, Tarot, Face Reading, Palm Reading, and Name Fortune analyses run <strong>100% on-device</strong>.
+      Your photos, birth date/time, and reading results are never transmitted to external AI API servers.
+    </p>
+
+    <h3>1. Data Processed &amp; Local Storage</h3>
+    <ul>
+      <li><strong>Profile information (name, gender, birth date/time, calendar type):</strong> Stored strictly in the local on-device Room database.</li>
+      <li><strong>Face &amp; palm photos:</strong> Processed locally on-device. If you choose to save them to history, they remain strictly inside private app storage (<code>history_images/</code>).</li>
+      <li><strong>App preferences (language, theme, notifications):</strong> Stored locally via Android DataStore.</li>
+      <li><strong>Cloud backup exclusion:</strong> Sensitive data (database and photos) are excluded from cloud backup and included only in direct device-to-device transfers.</li>
+    </ul>
+
+    <h3>2. Third-Party Services</h3>
+    <ul>
+      <li><strong>Google AdMob:</strong> Displays ads and measures ad performance in accordance with Google's Privacy Policy.</li>
+      <li><strong>Firebase Cloud Messaging (FCM):</strong> Manages push notification tokens if notifications are enabled.</li>
+    </ul>
+
+    <h3>3. Permissions</h3>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely for on-device face and palm reading analysis.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used solely for optional daily fortune briefing alerts.</li>
+    </ul>
+
+    <h3>4. Data Deletion</h3>
+    <p>
+      Go to <strong>Settings → Delete All My Data</strong> inside the App, or uninstall the App, to permanently delete all locally stored profiles, readings, and images.
+    </p>
+
+    <footer>
+      &copy; 2026 혜안 사주 · 타로 (HyeAn Saju &amp; Tarot). All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
